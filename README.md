@@ -129,6 +129,7 @@ Dalam program ini terdapat beberapa konsep struktur data, yaitu:
    Digunakan untuk menentukan arah penerjemahan dan memeriksa apakah kata yang dicari tersedia di dalam kamus.
 
 
+
 4. CARA KERJA PROGRAM
 
 Proses kerja aplikasi Kamus Mini adalah sebagai berikut:
