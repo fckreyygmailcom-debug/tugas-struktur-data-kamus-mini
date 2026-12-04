@@ -1,8 +1,11 @@
 PENJELASAN PROGRAM KAMUS MINI MENGGUNAKAN JAVA
 
 Nama: Muhammad Reyhan Febiansyah
+
 NIM: 202510370110281
+
 Program Studi: Informatika
+
 kelas : G
 
 
